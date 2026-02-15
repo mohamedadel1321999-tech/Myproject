@@ -1,0 +1,744 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\Asp.net API\\Day1\\Myproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\controllers\\paymentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\implmention\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\implmention\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\abstraction\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\abstraction\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/._SQL2022/MyAppData/True/SqlTable/dbo.Orders.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/._SQL2022/MyAppData/True/SqlTable/dbo.OrderItems.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\helper\\productitemordered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\helper\\productitemordered.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystore.shared\\dto\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|solutionrelative:mystore.shared\\dto\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystore.shared\\dto\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|solutionrelative:mystore.shared\\dto\\createorderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\abstraction\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\abstraction\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\implmetion\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\implmetion\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\abstraction\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\abstraction\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\cart\\customercart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\cart\\customercart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\implmention\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\implmention\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\order\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\order\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\order\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\order\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\implmetion\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\implmetion\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\implmetion\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\implmetion\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\cart\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\cart\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\implmention\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\implmention\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\abstraction\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\abstraction\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\implmetion\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\implmetion\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\proudcts\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\proudcts\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\proudcts\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\proudcts\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\abstraction\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\abstraction\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\entites\\proudcts\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\entites\\proudcts\\productbrand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\abstraction\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\abstraction\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystore.shared\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|solutionrelative:mystore.shared\\dto\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\abstraction\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\abstraction\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\migrations\\20260214234550_payorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\migrations\\20260214234550_payorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\abstraction\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\abstraction\\iaccountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystore.shared\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|solutionrelative:mystore.shared\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystore.shared\\dto\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|solutionrelative:mystore.shared\\dto\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\repo\\abstraction\\iaccountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\repo\\abstraction\\iaccountrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystore.shared\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4D26CEA-91CC-4E0D-8264-7E1DFDF2F9FC}|MyStore.Shared\\MyStore.Shared.csproj|solutionrelative:mystore.shared\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\helper\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\helper\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystorebl\\services\\implmetion\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCE992B0-E83E-4097-BFC3-0E22D5438F0D}|MyStoreBL\\MyStoreBL.csproj|solutionrelative:mystorebl\\services\\implmetion\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|d:\\c#\\asp.net api\\day1\\myproject\\mystoredal\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17E5B79C-3ADE-4657-A2F1-B5BCB074E88B}|MyStoreDaL\\MyStoreDaL.csproj|solutionrelative:mystoredal\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|d:\\c#\\asp.net api\\day1\\myproject\\myproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{04BF41DD-C1CA-4A41-A046-022D768E49A1}|Myproject\\MyStore.csproj|solutionrelative:myproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerCart.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Cart\\CustomerCart.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Cart\\CustomerCart.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Cart\\CustomerCart.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Cart\\CustomerCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:32:03.635Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "dbo.OrderItems [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/._SQL2022/MyAppData/True/SqlTable/dbo.OrderItems.sql",
+              "ToolTip": "dbo.OrderItems [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T21:40:05.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "dbo.Orders [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/._SQL2022/MyAppData/True/SqlTable/dbo.Orders.sql",
+              "ToolTip": "dbo.Orders [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-15T21:39:34.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductItemOrdered.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Helper\\ProductItemOrdered.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Helper\\ProductItemOrdered.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Helper\\ProductItemOrdered.cs",
+              "RelativeToolTip": "MyStoreDaL\\Helper\\ProductItemOrdered.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:26:30.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentsController.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\PaymentsController.cs",
+              "RelativeDocumentMoniker": "Myproject\\Controllers\\PaymentsController.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\PaymentsController.cs",
+              "RelativeToolTip": "Myproject\\Controllers\\PaymentsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:57:46.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Implmention\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Implmention\\OrderRepository.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Implmention\\OrderRepository.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Implmention\\OrderRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwBcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:31:47.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Abstraction\\IOrderRepository.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\IOrderRepository.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Abstraction\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:29:21.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\Address.cs",
+              "RelativeDocumentMoniker": "MyStore.Shared\\DTO\\Address.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\Address.cs",
+              "RelativeToolTip": "MyStore.Shared\\DTO\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:02:15.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateOrderDto.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\CreateOrderDto.cs",
+              "RelativeDocumentMoniker": "MyStore.Shared\\DTO\\CreateOrderDto.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\CreateOrderDto.cs",
+              "RelativeToolTip": "MyStore.Shared\\DTO\\CreateOrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:10:43.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Myproject\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Myproject\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAnwCQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:49:55.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IOrderService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Abstraction\\IOrderService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IOrderService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Abstraction\\IOrderService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:52:18.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\OrderService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Implmetion\\OrderService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\OrderService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Implmetion\\OrderService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAEwCQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:56:45.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Abstraction\\ICartRepository.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\ICartRepository.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Abstraction\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T00:50:55.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Implmention\\CartRepository.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Implmention\\CartRepository.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Implmention\\CartRepository.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Implmention\\CartRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAewBYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:09:47.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Order\\Order.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Order\\Order.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Order\\Order.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Order\\Order.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T01:28:36.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Order\\OrderItem.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Order\\OrderItem.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Order\\OrderItem.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Order\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:26:22.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\PaymentService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Implmetion\\PaymentService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\PaymentService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Implmetion\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:54:42.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Myproject\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Myproject\\Controllers\\CartController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T00:40:59.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\CartService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Implmetion\\CartService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\CartService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Implmetion\\CartService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:40:44.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Cart\\CartItem.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Cart\\CartItem.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Cart\\CartItem.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Cart\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T02:53:00.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Proudcts\\ProductType.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Proudcts\\ProductType.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Proudcts\\ProductType.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Proudcts\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:45:35.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Implmention\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Implmention\\ProductRepository.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Implmention\\ProductRepository.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Implmention\\ProductRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:22:39.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Myproject\\Controllers\\ProductsController.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Myproject\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwBsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T00:43:09.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Abstraction\\IProductRepository.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\IProductRepository.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Abstraction\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:50:46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\ProductService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Implmetion\\ProductService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\ProductService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Implmetion\\ProductService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBYAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:22:31.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProductBrand.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Proudcts\\ProductBrand.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Proudcts\\ProductBrand.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Proudcts\\ProductBrand.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Proudcts\\ProductBrand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:45:33.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Proudcts\\Product.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Entites\\Proudcts\\Product.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Entites\\Proudcts\\Product.cs",
+              "RelativeToolTip": "MyStoreDaL\\Entites\\Proudcts\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:45:37.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IProductService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Abstraction\\IProductService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IProductService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Abstraction\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T01:45:49.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Program.cs",
+              "RelativeDocumentMoniker": "Myproject\\Program.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Program.cs",
+              "RelativeToolTip": "Myproject\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T19:44:29.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\ICartService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Abstraction\\ICartService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\ICartService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Abstraction\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T00:51:22.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "MyStore.Shared\\DTO\\PaymentDto.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\PaymentDto.cs",
+              "RelativeToolTip": "MyStore.Shared\\DTO\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:58:39.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260214234550_payorder.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Migrations\\20260214234550_payorder.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Migrations\\20260214234550_payorder.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Migrations\\20260214234550_payorder.cs",
+              "RelativeToolTip": "MyStoreDaL\\Migrations\\20260214234550_payorder.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:45:56.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Abstraction\\IPaymentService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IPaymentService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Abstraction\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T23:54:02.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "accountController.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\accountController.cs",
+              "RelativeDocumentMoniker": "Myproject\\Controllers\\accountController.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\Controllers\\accountController.cs",
+              "RelativeToolTip": "Myproject\\Controllers\\accountController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T00:15:51.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAccountService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IAccountService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Abstraction\\IAccountService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Abstraction\\IAccountService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Abstraction\\IAccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:23:11.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "MyStore.Shared\\DTO\\RegisterDto.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\RegisterDto.cs",
+              "RelativeToolTip": "MyStore.Shared\\DTO\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:22:08.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\Login.cs",
+              "RelativeDocumentMoniker": "MyStore.Shared\\DTO\\Login.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\Login.cs",
+              "RelativeToolTip": "MyStore.Shared\\DTO\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:36:05.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAccountRepo.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\IAccountRepo.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Repo\\Abstraction\\IAccountRepo.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Repo\\Abstraction\\IAccountRepo.cs",
+              "RelativeToolTip": "MyStoreDaL\\Repo\\Abstraction\\IAccountRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:22:17.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Pagination.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Helper\\Pagination.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Helper\\Pagination.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Helper\\Pagination.cs",
+              "RelativeToolTip": "MyStoreDaL\\Helper\\Pagination.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:22:26.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "MyStore.Shared\\DTO\\UserDto.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStore.Shared\\DTO\\UserDto.cs",
+              "RelativeToolTip": "MyStore.Shared\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T22:22:39.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\AccountService.cs",
+              "RelativeDocumentMoniker": "MyStoreBL\\Services\\Implmetion\\AccountService.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreBL\\Services\\Implmetion\\AccountService.cs",
+              "RelativeToolTip": "MyStoreBL\\Services\\Implmetion\\AccountService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T21:51:25.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Enums\\Enums.cs",
+              "RelativeDocumentMoniker": "MyStoreDaL\\Enums\\Enums.cs",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\MyStoreDaL\\Enums\\Enums.cs",
+              "RelativeToolTip": "MyStoreDaL\\Enums\\Enums.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T01:22:11.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\appsettings.json",
+              "RelativeDocumentMoniker": "Myproject\\appsettings.json",
+              "ToolTip": "D:\\c#\\Asp.net API\\Day1\\Myproject\\Myproject\\appsettings.json",
+              "RelativeToolTip": "Myproject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T20:04:14.594Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
