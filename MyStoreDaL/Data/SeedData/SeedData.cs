@@ -17,9 +17,9 @@ namespace MyStoreDaL.Data.SeedData
             if (!context.Products.Any())
             {
                 var path = Path.Combine(
-                AppContext.BaseDirectory,       // مكان تشغيل الـ API
-                "..", "..", "..", "..",         // نصعد للـ Solution root
-                 "MyStoreDaL",                   // اسم مشروع DAL
+                AppContext.BaseDirectory,       
+                "..", "..", "..", "..",         
+                 "MyStoreDaL",                   
                    "Data",
                     "SeedData",
                     "products.json"

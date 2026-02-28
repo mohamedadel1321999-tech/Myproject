@@ -9,6 +9,9 @@ using System.Net;
 using System.Text;
 using System.Threading.Tasks;
 using MyStore.Shared.DTO;
+using Microsoft.AspNetCore.SignalR;
+using MyStoreDaL.Hup;
+using System.Runtime.InteropServices;
 
 namespace MyStoreBL.Services.Implmetion
 {
@@ -17,21 +20,23 @@ namespace MyStoreBL.Services.Implmetion
         private readonly IOrderRepository _orderRepo;
         private readonly IProductRepository _productRepo;
         private readonly ICartRepository _CartRepo;
+        private readonly IHubContext<NotificationHub> _hubContext;
 
         public OrderService(
             IOrderRepository orderRepo,
             IProductRepository productRepo,
-            ICartRepository cartRepo)
+            ICartRepository cartRepo,IHubContext<NotificationHub> hubContext)
         {
             _orderRepo = orderRepo;
             _productRepo = productRepo;
             _CartRepo = cartRepo;
+            _hubContext = hubContext;
         }
 
         public async Task<Order> CreateOrderAsync(
             string buyerEmail,
             string id,
-            Address address)
+            ShippingAddress ShippingAddress)
         {
             // 1️⃣ أجيب الباسكت
             var cart = await _CartRepo.GetCartAsync(id);
@@ -44,9 +49,9 @@ namespace MyStoreBL.Services.Implmetion
             // 2️⃣ أجيب المنتجات من SQL
             foreach (var item in cart.Items)
             {
-                var product = await _productRepo.GetByIdAsync(item.Id);
+                var product = await _productRepo.GetByIdAsync(item.ProductId);
 
-                if (product == null) continue;
+                if (product == null) return null;
 
                 // 3️⃣ Snapshot
                 var itemOrdered = new ProductItemOrdered
@@ -71,19 +76,31 @@ namespace MyStoreBL.Services.Implmetion
             var order = new Order
             {
                 BuyerEmail = buyerEmail,
-                ShipToAddress = address,
+                ShipToAddress = ShippingAddress,
                 OrderItems = orderItems,
-                Subtotal = subtotal
+                Subtotal = subtotal,
+                PaymentIntentId = cart.PaymentIntentId,
+                
+                
+                
             };
 
-            // 6️⃣ أحفظ
+            
             await _orderRepo.AddAsync(order);
+
             await _orderRepo.SaveChangesAsync();
 
-            // 7️⃣ امسح الباسكت
+            await _hubContext.Clients.User(buyerEmail).SendAsync("OrderCompleteNotification", order);
+
             await _CartRepo.DeleteCartAsync(id);
+           
 
             return order;
+        }
+
+        public async Task<Order> GetByIdAsync(int id, string buyerEmail)
+        {
+            return await _orderRepo.GetByIdAsync(id, buyerEmail);
         }
     }
 

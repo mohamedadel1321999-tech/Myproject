@@ -406,7 +406,7 @@ namespace MyStoreDaL.Migrations
 
             modelBuilder.Entity("MyStoreDaL.Entites.Order.Order", b =>
                 {
-                    b.OwnsOne("MyStoreDaL.Helper.Address", "ShipToAddress", b1 =>
+                    b.OwnsOne("MyStoreDaL.Helper.ShippingAddress", "ShipToAddress", b1 =>
                         {
                             b1.Property<int>("OrderId")
                                 .HasColumnType("int");
@@ -421,15 +421,16 @@ namespace MyStoreDaL.Migrations
 
                             b1.Property<string>("FirstName")
                                 .IsRequired()
-                                .HasColumnType("nvarchar(max)");
+                                .HasColumnType("nvarchar(max)")
+                                .HasAnnotation("Relational:JsonPropertyName", "name");
 
                             b1.Property<string>("LastName")
-                                .IsRequired()
                                 .HasColumnType("nvarchar(max)");
 
                             b1.Property<string>("Street")
                                 .IsRequired()
-                                .HasColumnType("nvarchar(max)");
+                                .HasColumnType("nvarchar(max)")
+                                .HasAnnotation("Relational:JsonPropertyName", "line1");
 
                             b1.HasKey("OrderId");
 

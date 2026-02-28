@@ -10,8 +10,9 @@ namespace MyStore.Shared.DTO
     public class CreateOrderDto
     {
         public string CartId { get; set; }
+        public int deliveryMethodId { get; set; }
 
-        public Address Address { get; set; }  // بدل ShippingAddressDto
+        public ShippingAddress ShippingAddress { get; set; }  // بدل ShippingAddressDto
     }
 
 }

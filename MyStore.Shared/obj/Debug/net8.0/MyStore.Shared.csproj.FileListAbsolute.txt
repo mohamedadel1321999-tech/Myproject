@@ -10,3 +10,4 @@ D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\MyStore.Shared.
 D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\refint\MyStore.Shared.dll
 D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\MyStore.Shared.pdb
 D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\ref\MyStore.Shared.dll
+D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\MyStore.Shared.sourcelink.json

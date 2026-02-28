@@ -4,15 +4,17 @@ using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
 using MyStoreBL.Services.Abstraction;
 using MyStoreBL.Services.Implmetion;
-using MyStoreBL.Services.Implmetion.MyStoreBL.Services.Implmetion;
 using MyStoreDaL.Data.SeedData;
 using MyStoreDaL.DataBase;
 using MyStoreDaL.Entites;
+using MyStoreDaL.Helper;
 using MyStoreDaL.Hup;
 using MyStoreDaL.Repo.Abstraction;
 using MyStoreDaL.Repo.Implmention;
 using StackExchange.Redis;
+using Stripe;
 using System;
+using System.Text.Json;
 using System.Text.Json.Serialization;
 
 namespace Myproject
@@ -57,6 +59,11 @@ namespace Myproject
             builder.Services.AddDbContext<AppDbContext>(options =>
             options.UseSqlServer(builder.Configuration.GetConnectionString("Mano")));
 
+            // Get your key from appsettings.json
+            StripeConfiguration.ApiKey = builder.Configuration.GetSection("StripeSettings")["SecretKey"];
+
+
+
             builder.Services.AddIdentity<AppUser, IdentityRole>()
                 .AddEntityFrameworkStores<AppDbContext>();
 
@@ -66,20 +73,26 @@ namespace Myproject
             .Add(new JsonStringEnumConverter());
     });
 
+
+          
+
             builder.Services.AddScoped<IAccountRepo, AccountRepo>();
             builder.Services.AddScoped<IAccountService, AccountService>();
 
 
             builder.Services.AddScoped<IProductRepository, ProductRepository>();
-            builder.Services.AddScoped<IProductService, ProductService>();
+            builder.Services.AddScoped<IProductService, MyStoreBL.Services.Implmetion.ProductService>();
 
             builder.Services.AddScoped<ICartRepository, CartRepository>();
             builder.Services.AddScoped<ICartService, CartService>();
 
             builder.Services.AddScoped<IOrderRepository, OrderRepository>();
-            builder.Services.AddScoped<IOrderService, OrderService>();
+            builder.Services.AddScoped<IOrderService, MyStoreBL.Services.Implmetion.OrderService>();
 
             builder.Services.AddScoped<IPaymentService, PaymentService>();
+
+
+
 
             builder.Services.AddSingleton<IConnectionMultiplexer>(sp =>
             {
@@ -90,7 +103,7 @@ namespace Myproject
 
                 return ConnectionMultiplexer.Connect(configuration);
             });
-
+            builder.Services.AddSingleton<Microsoft.AspNetCore.SignalR.IUserIdProvider, EmailUserIdProvider>();
 
             builder.Services.AddSignalR();
 
@@ -108,6 +121,7 @@ namespace Myproject
             app.UseCors(MyAllowSpecificOrigins);
             app.UseHttpsRedirection();
 
+            app.UseAuthentication();
             app.UseAuthorization();
             app.MapHub<NotificationHub>("/hub/notifications");
 

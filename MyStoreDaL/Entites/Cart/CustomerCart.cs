@@ -1,21 +1,24 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace MyStoreDaL.Entites.Cart
+﻿namespace MyStoreDaL.Entites.Cart
 {
     public class CustomerCart
     {
-        public string BuyerId { get; set; }
+        // الفرونت إند في SkiNet بيدور على كلمة id (سمول) 
+        // عشان كدة لازم نسميها Id هنا والـ Serializer هيحولها لـ id
+        public string id { get; set; } = Guid.NewGuid().ToString();
+
         public List<CartItem> Items { get; set; } = new();
 
-        public CustomerCart(string buyerId)
+        // الخصائص دي إجبارية عشان الـ Checkout يشتغل وما يرجعش undefined
+        public int? DeliveryMethodId { get; set; }
+        public string? ClientSecret { get; set; }
+        public string? PaymentIntentId { get; set; }
+        public decimal ShippingPrice { get; set; }
+
+        public CustomerCart() { } // Constructor فاضي عشان الـ Deserialization
+
+        public CustomerCart(string id)
         {
-            BuyerId = buyerId;
+            this.id = id;
         }
     }
-
-
 }

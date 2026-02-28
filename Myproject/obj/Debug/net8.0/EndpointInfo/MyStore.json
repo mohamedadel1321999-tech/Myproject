@@ -82,7 +82,7 @@
         }
       }
     },
-    "/api/Account/login": {
+    "/api/login": {
       "post": {
         "tags": [
           "Account"
@@ -219,7 +219,7 @@
         ],
         "parameters": [
           {
-            "name": "buyerId",
+            "name": "id",
             "in": "query",
             "schema": {
               "type": "string"
@@ -229,6 +229,46 @@
         "responses": {
           "200": {
             "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Orders/{id}": {
+      "get": {
+        "tags": [
+          "Orders"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Order"
+                }
+              }
+            }
           }
         }
       }
@@ -298,25 +338,32 @@
         ],
         "responses": {
           "200": {
-            "description": "OK"
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/CustomerCart"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CustomerCart"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CustomerCart"
+                }
+              }
+            }
           }
         }
       }
     },
-    "/api/Payments/confirm/{paymentIntentId}": {
+    "/api/Payments/webhook": {
       "post": {
         "tags": [
           "Payments"
-        ],
-        "parameters": [
-          {
-            "name": "paymentIntentId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "string"
-            }
-          }
         ],
         "responses": {
           "200": {
@@ -526,36 +573,10 @@
   },
   "components": {
     "schemas": {
-      "Address": {
-        "type": "object",
-        "properties": {
-          "firstName": {
-            "type": "string",
-            "nullable": true
-          },
-          "lastName": {
-            "type": "string",
-            "nullable": true
-          },
-          "street": {
-            "type": "string",
-            "nullable": true
-          },
-          "city": {
-            "type": "string",
-            "nullable": true
-          },
-          "country": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "additionalProperties": false
-      },
       "CartItem": {
         "type": "object",
         "properties": {
-          "id": {
+          "productId": {
             "type": "integer",
             "format": "int32"
           },
@@ -567,13 +588,21 @@
             "type": "number",
             "format": "double"
           },
+          "quantity": {
+            "type": "integer",
+            "format": "int32"
+          },
           "pictureUrl": {
             "type": "string",
             "nullable": true
           },
-          "quantity": {
-            "type": "integer",
-            "format": "int32"
+          "brand": {
+            "type": "string",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
           }
         },
         "additionalProperties": false
@@ -585,8 +614,12 @@
             "type": "string",
             "nullable": true
           },
-          "address": {
-            "$ref": "#/components/schemas/Address"
+          "deliveryMethodId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "shippingAddress": {
+            "$ref": "#/components/schemas/ShippingAddress"
           }
         },
         "additionalProperties": false
@@ -594,7 +627,7 @@
       "CustomerCart": {
         "type": "object",
         "properties": {
-          "buyerId": {
+          "id": {
             "type": "string",
             "nullable": true
           },
@@ -604,6 +637,23 @@
               "$ref": "#/components/schemas/CartItem"
             },
             "nullable": true
+          },
+          "deliveryMethodId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "clientSecret": {
+            "type": "string",
+            "nullable": true
+          },
+          "paymentIntentId": {
+            "type": "string",
+            "nullable": true
+          },
+          "shippingPrice": {
+            "type": "number",
+            "format": "double"
           }
         },
         "additionalProperties": false
@@ -652,7 +702,7 @@
             "$ref": "#/components/schemas/OrderStatus"
           },
           "shipToAddress": {
-            "$ref": "#/components/schemas/Address"
+            "$ref": "#/components/schemas/ShippingAddress"
           },
           "paymentIntentId": {
             "type": "string",
@@ -816,6 +866,32 @@
             "nullable": true
           },
           "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ShippingAddress": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "lastName": {
+            "type": "string",
+            "nullable": true
+          },
+          "line1": {
+            "type": "string",
+            "nullable": true
+          },
+          "city": {
+            "type": "string",
+            "nullable": true
+          },
+          "country": {
             "type": "string",
             "nullable": true
           }

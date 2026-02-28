@@ -31,9 +31,9 @@ namespace MyStore.Controllers
         }
 
         [HttpDelete]
-        public async Task DeleteCart(string buyerId)
+        public async Task DeleteCart(string id)
         {
-            await _cartService.DeleteCartAsync(buyerId);
+            await _cartService.DeleteCartAsync(id);
         }
     }
 

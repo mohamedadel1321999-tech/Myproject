@@ -5,6 +5,8 @@ using MyStore.Shared.DTO;
 using MyStoreDaL.Entites.Order;
 using System.Security.Claims;
 using System.Threading.Tasks;
+using Microsoft.VisualBasic;
+using MyStoreBL.Services.Implmetion;
 
 namespace MyStoreAPI.Controllers
 {
@@ -19,7 +21,20 @@ namespace MyStoreAPI.Controllers
             _orderService = orderService;
         }
 
-        // POST api/orders
+        [HttpGet("{id}")]
+        public async Task<ActionResult<Order>> GetOrderForUser(int id)
+        {
+
+         var buyerEmail = User.FindFirst(ClaimTypes.Email)?.Value;
+         var order = await _orderService.GetByIdAsync(id, buyerEmail);
+
+            if (order == null)
+                return NotFound();
+            else
+                return Ok(order);
+
+
+        }
         [HttpPost]
         public async Task<ActionResult<Order>> CreateOrder([FromBody] CreateOrderDto dto)
         {
@@ -37,7 +52,7 @@ namespace MyStoreAPI.Controllers
                 var order = await _orderService.CreateOrderAsync(
                     buyerEmail,
                     dto.CartId,
-                    dto.Address
+                    dto.ShippingAddress
                 );
 
                 if (order == null)

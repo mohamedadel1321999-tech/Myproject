@@ -17,3 +17,4 @@ D:\c#\Asp.net API\Day1\Myproject\MyStoreBL\obj\Debug\net8.0\refint\MyStoreBL.dll
 D:\c#\Asp.net API\Day1\Myproject\MyStoreBL\obj\Debug\net8.0\MyStoreBL.pdb
 D:\c#\Asp.net API\Day1\Myproject\MyStoreBL\obj\Debug\net8.0\MyStoreBL.genruntimeconfig.cache
 D:\c#\Asp.net API\Day1\Myproject\MyStoreBL\obj\Debug\net8.0\ref\MyStoreBL.dll
+D:\c#\Asp.net API\Day1\Myproject\MyStoreBL\obj\Debug\net8.0\MyStoreBL.sourcelink.json

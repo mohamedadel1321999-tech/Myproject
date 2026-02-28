@@ -24,8 +24,8 @@ namespace MyStoreBL.Services.Implmetion
         public Task<CustomerCart> UpdateCartAsync(CustomerCart cart)
             => _cartRepo.UpdateCartAsync(cart);
 
-        public Task<bool> DeleteCartAsync(string buyerId)
-            => _cartRepo.DeleteCartAsync(buyerId);
+        public Task<bool> DeleteCartAsync(string id)
+            => _cartRepo.DeleteCartAsync(id);
     }
 
 }

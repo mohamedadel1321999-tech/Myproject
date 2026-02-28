@@ -1,6 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using MyStoreBL.Services.Abstraction;
+using MyStoreDaL.Entites.Cart;
 using MyStoreDaL.Repo.Abstraction;
+using Stripe;
+using Microsoft.Extensions.Configuration; 
 
 [ApiController]
 [Route("api/[controller]")]
@@ -8,61 +11,69 @@ public class PaymentsController : ControllerBase
 {
     private readonly IPaymentService _paymentService;
     private readonly IOrderRepository _orderRepo;
+    private readonly string _whSecret;
 
+    // Fixed Constructor
     public PaymentsController(
         IPaymentService paymentService,
-        IOrderRepository orderRepo)
+        IOrderRepository orderRepo,
+        IConfiguration config) // Added IConfiguration here
     {
         _paymentService = paymentService;
         _orderRepo = orderRepo;
+        // This pulls the whsec_ key from your appsettings
+        _whSecret = config["StripeSettings:WhSecret"];
     }
 
-    // 🔥 ده اللي الفرونت مستنيه
-    // POST: api/payments/{cartId}
     [HttpPost("{cartId}")]
-    public async Task<ActionResult> CreateOrUpdatePaymentIntent(string cartId)
+    public async Task<ActionResult<CustomerCart>> CreateOrUpdatePaymentIntent(string cartId)
     {
+        if (string.IsNullOrEmpty(cartId) || cartId == "undefined")
+            return BadRequest("CartId is missing or undefined from front-end");
+
+        var cart = await _paymentService.CreateOrUpdatePaymentIntent(cartId);
+        if (cart == null) return BadRequest("Problem with your basket");
+
+        return Ok(cart);
+    }
+
+    [HttpPost("webhook")]
+    public async Task<ActionResult> StripeWebhook()
+    {
+        var json = await new StreamReader(HttpContext.Request.Body).ReadToEndAsync();
+
         try
         {
-            if (string.IsNullOrEmpty(cartId))
-                return BadRequest("CartId is required");
+            var stripeEvent = EventUtility.ConstructEvent(json,
+                Request.Headers["Stripe-Signature"], _whSecret,
+                throwOnApiVersionMismatch: false);
+        
 
-            if (!int.TryParse(cartId, out int id))
-                return BadRequest("CartId must be a number");
+            PaymentIntent intent;
 
-            var order = await _orderRepo.GetByIdAsync(id);
+            // Using strings here is much safer in .NET to avoid 'Events' errors
+            switch (stripeEvent.Type)
+            {
+                case "payment_intent.succeeded":
+                    intent = (PaymentIntent)stripeEvent.Data.Object;
+                    // 🔥 This line changes status to PaymentReceived (1)
+                    await _paymentService.UpdateOrderPaymentSucceeded(intent.Id);
+                    break;
 
-            if (order == null)
-                return NotFound("Order not found");
+                case "payment_intent.payment_failed":
+                    intent = (PaymentIntent)stripeEvent.Data.Object;
+                    // Optional: logic for failed payment
+                    break;
+            }
 
-            var paymentIntentId =
-                await _paymentService.CreateOrUpdatePaymentIntentAsync(order);
-
-            order.PaymentIntentId = paymentIntentId;
-            await _orderRepo.SaveChangesAsync();
-
-            return Ok(order);
+            return Ok(); // Tell Stripe we got the message
         }
-        catch (Exception ex)
+        catch (StripeException e)
         {
-            return StatusCode(500, $"Internal server error: {ex.Message}");
+            return BadRequest(e.Message);
         }
     }
 
-    // 🔥 ده لو عايز تعمل confirm
-    [HttpPost("confirm/{paymentIntentId}")]
-    public async Task<ActionResult> ConfirmPayment(string paymentIntentId)
-    {
-        var result =
-            await _paymentService.ConfirmPaymentAsync(paymentIntentId);
-
-        if (!result)
-            return BadRequest("Payment confirmation failed.");
-
-        return Ok();
-    }
-
-    // 🔥 ده اللي بيحل 404 بتاع delivery-methods
     [HttpGet("delivery-methods")]
     public IActionResult GetDeliveryMethods()
     {
@@ -71,7 +82,6 @@ public class PaymentsController : ControllerBase
             new { Id = 1, ShortName = "Standard", Price = 50 },
             new { Id = 2, ShortName = "Express", Price = 100 }
         };
-
         return Ok(methods);
     }
 }

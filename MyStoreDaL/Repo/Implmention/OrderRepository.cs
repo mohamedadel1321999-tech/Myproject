@@ -21,11 +21,12 @@ namespace MyStoreDaL.Repo.Implmention
             await _context.Orders.AddAsync(order);
         }
 
-        public async Task<Order> GetByIdAsync(int id)
+        public async Task<Order> GetByIdAsync(int id, string buyerEmail)
         {
             return await _context.Orders
                 .Include(o => o.OrderItems)
-                .FirstOrDefaultAsync(o => o.Id == id);
+                .Include(o=> o.ShipToAddress)
+                .FirstOrDefaultAsync(x => x.Id == id && x.BuyerEmail == buyerEmail);
         }
 
         public async Task<Order> GetOrderByPaymentIntentIdAsync(string paymentIntentId)

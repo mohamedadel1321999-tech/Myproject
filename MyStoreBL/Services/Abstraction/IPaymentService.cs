@@ -1,4 +1,5 @@
-﻿using MyStoreDaL.Entites.Order;
+﻿using MyStoreDaL.Entites.Cart;
+using MyStoreDaL.Entites.Order;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,13 +8,16 @@ using System.Threading.Tasks;
 
 namespace MyStoreBL.Services.Abstraction
 {
-    public interface IPaymentService
-    {
-        // ينشئ أو يحدث PaymentIntent للطلب
-        Task<string> CreateOrUpdatePaymentIntentAsync(Order order);
+   
+        public interface IPaymentService
+        {
 
-        // يؤكد الدفع بعد ما العميل يدفع
-        Task<bool> ConfirmPaymentAsync(string paymentIntentId);
+
+            Task<Order> UpdateOrderPaymentSucceeded(string paymentIntentId);
+            Task<CustomerCart> CreateOrUpdatePaymentIntent(string Cartid);
+
+            Task<bool> ConfirmPaymentAsync(string paymentIntentId);
+        }
     }
 
-}
+

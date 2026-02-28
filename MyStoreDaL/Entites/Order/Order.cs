@@ -23,7 +23,7 @@ namespace MyStoreDaL.Entites.Order
 
         public OrderStatus Status { get; set; } = OrderStatus.Pending;
 
-        public Address ShipToAddress { get; set; }
+        public ShippingAddress ShipToAddress { get; set; }
         public string PaymentIntentId { get; set; }
     }
 

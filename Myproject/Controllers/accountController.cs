@@ -23,11 +23,11 @@ namespace MyStore.Controllers
         public async Task<ActionResult<UserDto>> GetUserInfo()
         {
             var userDto = await _accountService.GetUserInfo(User); // نمرر User مباشرة
-            if (userDto == null) return Unauthorized();
+            if (userDto == null) return Ok(null);
             return Ok(userDto);
         }
 
-        // 🔹 Endpoint لتسجيل مستخدم جديد
+        
         [HttpPost("register")]
         public async Task<ActionResult<UserDto>> Register([FromBody] RegisterDto registerDto)
         {
@@ -36,8 +36,8 @@ namespace MyStore.Controllers
             return Ok(userDto);
         }
 
-        // 🔹 Endpoint لتسجيل دخول مستخدم موجود
-        [HttpPost("login")]
+        [AllowAnonymous]
+        [HttpPost("/api/login")]
         public async Task<ActionResult<UserDto>> Login([FromBody] Login loginDto)
         {
             var userDto = await _accountService.Login(loginDto);

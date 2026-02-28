@@ -15,3 +15,4 @@ D:\c#\Asp.net API\Day1\Myproject\MyStoreDaL\obj\Debug\net8.0\refint\MyStoreDaL.d
 D:\c#\Asp.net API\Day1\Myproject\MyStoreDaL\obj\Debug\net8.0\MyStoreDaL.pdb
 D:\c#\Asp.net API\Day1\Myproject\MyStoreDaL\obj\Debug\net8.0\MyStoreDaL.genruntimeconfig.cache
 D:\c#\Asp.net API\Day1\Myproject\MyStoreDaL\obj\Debug\net8.0\ref\MyStoreDaL.dll
+D:\c#\Asp.net API\Day1\Myproject\MyStoreDaL\obj\Debug\net8.0\MyStoreDaL.sourcelink.json

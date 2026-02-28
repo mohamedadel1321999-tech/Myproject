@@ -30,6 +30,7 @@ namespace MyStoreDaL.DataBase
             builder.Entity<Order>().Property(s => s.Subtotal).HasPrecision(18,2);
            builder.Entity<OrderItem>().OwnsOne(oi => oi.ItemOrdered);
             builder.Entity<OrderItem>().Property(p => p.Price).HasPrecision(18,2);
+            
         }
         
 

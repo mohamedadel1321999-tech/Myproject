@@ -12,7 +12,8 @@ namespace MyStoreBL.Services.Abstraction
 {
     public interface IOrderService
     {
-        Task<Order> CreateOrderAsync(string buyerEmail, string basketId, Address address);
+        Task<Order> CreateOrderAsync(string buyerEmail, string basketId, ShippingAddress ShippingAddress);
+        Task<Order> GetByIdAsync(int id, string buyerEmail);
     }
 
 }
