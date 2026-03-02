@@ -1,0 +1,10 @@
+﻿[
+    {
+        "ShortName": "Standard",
+        "Price": 50
+    },
+    {
+        "ShortName": "Express",
+        "Price": 100
+    }
+]

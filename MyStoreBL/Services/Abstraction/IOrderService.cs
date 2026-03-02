@@ -14,6 +14,7 @@ namespace MyStoreBL.Services.Abstraction
     {
         Task<Order> CreateOrderAsync(string buyerEmail, string basketId, ShippingAddress ShippingAddress);
         Task<Order> GetByIdAsync(int id, string buyerEmail);
+        Task<IReadOnlyList<Order>> GetOrdersForUserAsync(string buyerEmail);
     }
 
 }

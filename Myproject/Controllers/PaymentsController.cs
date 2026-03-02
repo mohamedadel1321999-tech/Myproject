@@ -3,7 +3,8 @@ using MyStoreBL.Services.Abstraction;
 using MyStoreDaL.Entites.Cart;
 using MyStoreDaL.Repo.Abstraction;
 using Stripe;
-using Microsoft.Extensions.Configuration; 
+using Microsoft.Extensions.Configuration;
+using MyStoreDaL.Entites.Order;
 
 [ApiController]
 [Route("api/[controller]")]
@@ -12,17 +13,19 @@ public class PaymentsController : ControllerBase
     private readonly IPaymentService _paymentService;
     private readonly IOrderRepository _orderRepo;
     private readonly string _whSecret;
+    private readonly IDeliveryMethodRepository _deliveryMethodRepository;
 
     // Fixed Constructor
     public PaymentsController(
         IPaymentService paymentService,
         IOrderRepository orderRepo,
-        IConfiguration config) // Added IConfiguration here
+        IConfiguration config,IDeliveryMethodRepository deliveryMethodRepository) // Added IConfiguration here
     {
         _paymentService = paymentService;
         _orderRepo = orderRepo;
         // This pulls the whsec_ key from your appsettings
         _whSecret = config["StripeSettings:WhSecret"];
+        _deliveryMethodRepository = deliveryMethodRepository;
     }
 
     [HttpPost("{cartId}")]
@@ -75,13 +78,9 @@ public class PaymentsController : ControllerBase
     }
 
     [HttpGet("delivery-methods")]
-    public IActionResult GetDeliveryMethods()
+    public async Task<ActionResult<List<DeliveryMethod>>> GetDeliveryMethods()
     {
-        var methods = new[]
-        {
-            new { Id = 1, ShortName = "Standard", Price = 50 },
-            new { Id = 2, ShortName = "Express", Price = 100 }
-        };
+        var methods = await _deliveryMethodRepository.GetAllAsync();
         return Ok(methods);
     }
 }

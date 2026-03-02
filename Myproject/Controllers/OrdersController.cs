@@ -43,7 +43,7 @@ namespace MyStoreAPI.Controllers
 
             try
             {
-                // 🔑 نجيب الايميل من الكوكيز/Claims
+               
                 var buyerEmail = User.FindFirst(ClaimTypes.Email)?.Value;
 
                 if (string.IsNullOrEmpty(buyerEmail))
@@ -64,6 +64,15 @@ namespace MyStoreAPI.Controllers
             {
                 return StatusCode(500, $"Internal server error: {ex.Message}");
             }
+        }
+        [HttpGet]
+        public async Task<ActionResult<Order>> GetorderUser()
+        {
+            var buyerEmail = User.FindFirstValue(ClaimTypes.Email);
+            if (string.IsNullOrEmpty(buyerEmail))
+                return BadRequest("User Not Found");
+            var order = await _orderService.GetOrdersForUserAsync(buyerEmail);
+            return Ok(order);
         }
     }
 }

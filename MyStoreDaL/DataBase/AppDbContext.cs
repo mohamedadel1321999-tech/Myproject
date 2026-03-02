@@ -1,6 +1,7 @@
 ﻿
 
 using Microsoft.EntityFrameworkCore;
+using MyStoreDaL.Entites.Cart;
 using MyStoreDaL.Entites.Order;
 
 namespace MyStoreDaL.DataBase
@@ -18,6 +19,8 @@ namespace MyStoreDaL.DataBase
         public DbSet<ProductBrand> ProductBrands { get; set; }
         public DbSet<Order> Orders { get; set; }
         public DbSet<OrderItem> OrderItems { get; set; }
+        public DbSet<DeliveryMethod> DeliveryMethods { get; set; }
+        public DbSet<Coupon> Coupons { get; set; }
 
         protected override void OnModelCreating(ModelBuilder builder)
         {

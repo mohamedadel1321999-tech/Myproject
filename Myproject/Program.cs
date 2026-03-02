@@ -91,6 +91,10 @@ namespace Myproject
 
             builder.Services.AddScoped<IPaymentService, PaymentService>();
 
+            builder.Services.AddScoped<IDeliveryMethodRepository, DeliveryMethodRepository>();
+
+            builder.Services.AddScoped<ICouponRepository, CouponRepository>();
+            builder.Services.AddScoped<ICouponService, MyStoreBL.Services.Implmetion.CouponService>();
 
 
 
@@ -128,6 +132,7 @@ namespace Myproject
             using var scope = app.Services.CreateScope();
             var context = scope.ServiceProvider.GetRequiredService<AppDbContext>();
             await SeedData.SeedProducts(context);
+            await SeedData.SeedDeliveryMethods(context);
 
 
             app.MapControllers();

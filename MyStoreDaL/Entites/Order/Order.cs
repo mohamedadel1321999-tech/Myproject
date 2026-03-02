@@ -25,6 +25,13 @@ namespace MyStoreDaL.Entites.Order
 
         public ShippingAddress ShipToAddress { get; set; }
         public string PaymentIntentId { get; set; }
+
+        public decimal ShippingPrice { get; set; }
+        public int? DeliveryMethodId { get; set; }
+        public DeliveryMethod DeliveryMethod { get; set; }
+
+        public decimal Discount { get; set; }
+        public decimal Total => Subtotal + Discount - ShippingPrice;
     }
 
 }

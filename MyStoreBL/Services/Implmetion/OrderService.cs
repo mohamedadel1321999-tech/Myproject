@@ -21,16 +21,19 @@ namespace MyStoreBL.Services.Implmetion
         private readonly IProductRepository _productRepo;
         private readonly ICartRepository _CartRepo;
         private readonly IHubContext<NotificationHub> _hubContext;
+        private readonly IDeliveryMethodRepository _deliveryMethodRepository;
+        
 
         public OrderService(
             IOrderRepository orderRepo,
             IProductRepository productRepo,
-            ICartRepository cartRepo,IHubContext<NotificationHub> hubContext)
+            ICartRepository cartRepo,IHubContext<NotificationHub> hubContext,IDeliveryMethodRepository deliveryMethodRepository)
         {
             _orderRepo = orderRepo;
             _productRepo = productRepo;
             _CartRepo = cartRepo;
             _hubContext = hubContext;
+            _deliveryMethodRepository = deliveryMethodRepository;
         }
 
         public async Task<Order> CreateOrderAsync(
@@ -40,9 +43,20 @@ namespace MyStoreBL.Services.Implmetion
         {
             // 1️⃣ أجيب الباسكت
             var cart = await _CartRepo.GetCartAsync(id);
+            
 
             if (cart == null || cart.Items.Count == 0)
                 return null;
+
+            decimal discount = 0;
+            if (cart.Coupon != null)
+                if (cart.Coupon.AmountOff.HasValue)
+                    discount = cart.Coupon.AmountOff.Value;
+                else if (cart.Coupon.PercentOff.HasValue)
+                    discount = cart.Coupon.PercentOff.Value;
+
+                    var deliverymethod = await _deliveryMethodRepository.GetByIdAsync(cart.DeliveryMethodId ?? 0);
+            if (deliverymethod == null) return null;
 
             var orderItems = new List<OrderItem>();
 
@@ -80,9 +94,9 @@ namespace MyStoreBL.Services.Implmetion
                 OrderItems = orderItems,
                 Subtotal = subtotal,
                 PaymentIntentId = cart.PaymentIntentId,
-                
-                
-                
+                DeliveryMethod = deliverymethod,
+                ShippingPrice = deliverymethod.Price,
+                Discount = discount
             };
 
             
@@ -101,6 +115,15 @@ namespace MyStoreBL.Services.Implmetion
         public async Task<Order> GetByIdAsync(int id, string buyerEmail)
         {
             return await _orderRepo.GetByIdAsync(id, buyerEmail);
+        }
+
+        public async Task <IReadOnlyList<Order>> GetOrdersForUserAsync(string buyerEmail)
+        {
+            if (string.IsNullOrEmpty(buyerEmail))
+                return null;
+            var order = await _orderRepo.GetOrdersForUserAsync(buyerEmail);
+            return order;
+           
         }
     }
 

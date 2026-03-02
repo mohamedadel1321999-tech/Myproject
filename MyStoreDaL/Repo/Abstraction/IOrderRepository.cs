@@ -10,7 +10,7 @@ namespace MyStoreDaL.Repo.Abstraction
     public interface IOrderRepository
     {
         Task AddAsync(Order order);
-        Task<Order> GetByIdAsync(int id , string buyerEmail);
+        Task<Order> GetByIdAsync(int id , string buyerEmail );
         Task<IReadOnlyList<Order>> GetOrdersForUserAsync(string email);
         Task<Order> GetOrderByPaymentIntentIdAsync(string paymentIntentId);
         Task SaveChangesAsync();

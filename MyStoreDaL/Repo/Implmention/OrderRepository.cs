@@ -26,7 +26,8 @@ namespace MyStoreDaL.Repo.Implmention
             return await _context.Orders
                 .Include(o => o.OrderItems)
                 .Include(o=> o.ShipToAddress)
-                .FirstOrDefaultAsync(x => x.Id == id && x.BuyerEmail == buyerEmail);
+                .Include(o=>o.DeliveryMethod)
+                .FirstOrDefaultAsync(x => x.Id == id && x.BuyerEmail == buyerEmail );
         }
 
         public async Task<Order> GetOrderByPaymentIntentIdAsync(string paymentIntentId)
