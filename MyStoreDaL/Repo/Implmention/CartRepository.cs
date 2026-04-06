@@ -31,8 +31,7 @@ namespace MyStoreDaL.Repo.Implmention
 
         public async Task<CustomerCart> UpdateCartAsync(CustomerCart cart)
         {
-            // هنا لازم نستخدم cart.Id لأننا غيرنا اسم الخاصية في الـ Entity
-            // وده الـ Key اللي هيتخزن بيه في Redis
+            
             var created = await _database.StringSetAsync(
                 cart.id,
                 JsonSerializer.Serialize(cart),

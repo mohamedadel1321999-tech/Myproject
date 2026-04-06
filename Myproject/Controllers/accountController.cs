@@ -17,12 +17,10 @@ namespace MyStore.Controllers
         {
             _accountService = accountService;
         }
-
-        // 🔹 Endpoint لجلب بيانات المستخدم الحالي
         [HttpGet("user-info")]
         public async Task<ActionResult<UserDto>> GetUserInfo()
         {
-            var userDto = await _accountService.GetUserInfo(User); // نمرر User مباشرة
+            var userDto = await _accountService.GetUserInfo(User); 
             if (userDto == null) return Ok(null);
             return Ok(userDto);
         }

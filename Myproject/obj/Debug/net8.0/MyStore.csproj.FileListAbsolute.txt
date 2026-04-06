@@ -167,3 +167,4 @@ D:\c#\Asp.net API\Day1\Myproject\Myproject\bin\Debug\net8.0\Google.Apis.Calendar
 D:\c#\Asp.net API\Day1\Myproject\Myproject\bin\Debug\net8.0\Google.Apis.Core.dll
 D:\c#\Asp.net API\Day1\Myproject\Myproject\bin\Debug\net8.0\System.Management.dll
 D:\c#\Asp.net API\Day1\Myproject\Myproject\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Management.dll
+D:\c#\Asp.net API\Day1\Myproject\Myproject\bin\Debug\net8.0\AutoMapper.dll

@@ -10,10 +10,10 @@ namespace MyStoreDaL.Enums
     {
         public enum ProductSortOption
         {
-            Default = 0,      // Sort by Id
-            Alphabetical,     // Sort by Name ascending
-            PriceLowToHigh,   // Sort by Price ascending
-            PriceHighToLow    // Sort by Price descending
+            Default = 0,     
+            Alphabetical,     
+            PriceLowToHigh,   
+            PriceHighToLow   
         }
         public enum OrderStatus
         {

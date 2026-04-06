@@ -12,7 +12,7 @@ namespace MyStore.Shared.DTO
         public string CartId { get; set; }
         public int deliveryMethodId { get; set; }
 
-        public ShippingAddress ShippingAddress { get; set; }  // بدل ShippingAddressDto
+        public ShippingAddress ShippingAddress { get; set; }  
     }
 
 }

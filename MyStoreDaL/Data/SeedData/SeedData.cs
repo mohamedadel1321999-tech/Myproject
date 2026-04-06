@@ -14,7 +14,7 @@ namespace MyStoreDaL.Data.SeedData
     {
         public static async Task SeedProducts(AppDbContext context)
         {
-            // لو الداتا بيز فاضية
+          
             if (!context.Products.Any())
             {
                 var path = Path.Combine(

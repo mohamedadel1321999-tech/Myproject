@@ -41,7 +41,7 @@ namespace MyStoreBL.Services.Implmetion
             string id,
             ShippingAddress ShippingAddress)
         {
-            // 1️⃣ أجيب الباسكت
+            
             var cart = await _CartRepo.GetCartAsync(id);
             
 
@@ -60,14 +60,14 @@ namespace MyStoreBL.Services.Implmetion
 
             var orderItems = new List<OrderItem>();
 
-            // 2️⃣ أجيب المنتجات من SQL
+      
             foreach (var item in cart.Items)
             {
                 var product = await _productRepo.GetByIdAsync(item.ProductId);
 
                 if (product == null) return null;
 
-                // 3️⃣ Snapshot
+                
                 var itemOrdered = new ProductItemOrdered
                 {
                     ProductItemId = product.Id,
@@ -83,10 +83,10 @@ namespace MyStoreBL.Services.Implmetion
                 });
             }
 
-            // 4️⃣ أحسب Subtotal
+          
             var subtotal = orderItems.Sum(x => x.Price * x.Quantity);
 
-            // 5️⃣ أعمل Order
+            
             var order = new Order
             {
                 BuyerEmail = buyerEmail,

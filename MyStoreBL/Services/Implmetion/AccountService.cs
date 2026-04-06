@@ -24,7 +24,7 @@ public class AccountService : IAccountService
         {
             Email = appUser.Email,
             DisplayName = appUser.DisplayName,
-            Token = "" // لو عايز JWT تضيف هنا
+            Token = "" 
         };
     }
 

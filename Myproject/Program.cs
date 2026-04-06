@@ -2,6 +2,7 @@
 using Microsoft.AspNetCore.Identity;
 using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
+using MyStoreBL.BackGroundServices;
 using MyStoreBL.Services.Abstraction;
 using MyStoreBL.Services.Implmetion;
 using MyStoreDaL.Data.SeedData;
@@ -25,8 +26,8 @@ namespace Myproject
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            builder.Logging.ClearProviders(); // يمسح كل الـ Providers
-            builder.Logging.AddConsole();     // يكتب اللوج في Console بدل Event Log
+            builder.Logging.ClearProviders(); 
+            builder.Logging.AddConsole();     
 
             var MyAllowSpecificOrigins = "_myAllowSpecificOrigins";
 
@@ -38,19 +39,13 @@ namespace Myproject
                     policy.WithOrigins("https://localhost:4200")
                     .AllowAnyHeader()
                     .AllowAnyMethod()
-                    .AllowCredentials(); // Authentication cookies
+                    .AllowCredentials(); 
                 });
             });
 
-            //  pipeline
-
-
-
-            // Add services to the container.
-           
 
             builder.Services.AddControllers();
-            // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+             https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();
             builder.Services.AddSwaggerGen();
 
@@ -59,7 +54,7 @@ namespace Myproject
             builder.Services.AddDbContext<AppDbContext>(options =>
             options.UseSqlServer(builder.Configuration.GetConnectionString("Mano")));
 
-            // Get your key from appsettings.json
+           
             StripeConfiguration.ApiKey = builder.Configuration.GetSection("StripeSettings")["SecretKey"];
 
 
@@ -95,6 +90,8 @@ namespace Myproject
 
             builder.Services.AddScoped<ICouponRepository, CouponRepository>();
             builder.Services.AddScoped<ICouponService, MyStoreBL.Services.Implmetion.CouponService>();
+
+            builder.Services.AddHostedService<CouponExpirationWorker>();
 
 
 

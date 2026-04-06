@@ -11,3 +11,16 @@ D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\refint\MyStore.
 D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\MyStore.Shared.pdb
 D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\ref\MyStore.Shared.dll
 D:\c#\Asp.net API\Day1\Myproject\MyStore.Shared\obj\Debug\net8.0\MyStore.Shared.sourcelink.json
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\bin\Debug\net8.0\MyStore.Shared.deps.json
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\bin\Debug\net8.0\MyStore.Shared.dll
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\bin\Debug\net8.0\MyStore.Shared.pdb
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.csproj.AssemblyReference.cache
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.AssemblyInfoInputs.cache
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.AssemblyInfo.cs
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.csproj.CoreCompileInputs.cache
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.sourcelink.json
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.dll
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\refint\MyStore.Shared.dll
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\MyStore.Shared.pdb
+D:\c#\Asp.net API\Day1\Skinet\Skinet.Shared\obj\Debug\net8.0\ref\MyStore.Shared.dll

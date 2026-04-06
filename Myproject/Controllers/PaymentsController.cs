@@ -19,11 +19,10 @@ public class PaymentsController : ControllerBase
     public PaymentsController(
         IPaymentService paymentService,
         IOrderRepository orderRepo,
-        IConfiguration config,IDeliveryMethodRepository deliveryMethodRepository) // Added IConfiguration here
+        IConfiguration config,IDeliveryMethodRepository deliveryMethodRepository) 
     {
         _paymentService = paymentService;
         _orderRepo = orderRepo;
-        // This pulls the whsec_ key from your appsettings
         _whSecret = config["StripeSettings:WhSecret"];
         _deliveryMethodRepository = deliveryMethodRepository;
     }
@@ -54,22 +53,19 @@ public class PaymentsController : ControllerBase
 
             PaymentIntent intent;
 
-            // Using strings here is much safer in .NET to avoid 'Events' errors
             switch (stripeEvent.Type)
             {
                 case "payment_intent.succeeded":
                     intent = (PaymentIntent)stripeEvent.Data.Object;
-                    // 🔥 This line changes status to PaymentReceived (1)
                     await _paymentService.UpdateOrderPaymentSucceeded(intent.Id);
                     break;
 
                 case "payment_intent.payment_failed":
                     intent = (PaymentIntent)stripeEvent.Data.Object;
-                    // Optional: logic for failed payment
                     break;
             }
 
-            return Ok(); // Tell Stripe we got the message
+            return Ok(); 
         }
         catch (StripeException e)
         {

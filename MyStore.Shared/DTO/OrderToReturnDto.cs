@@ -11,7 +11,7 @@ namespace MyStore.Shared.DTO
         public int Id { get; set; }
         public string BuyerEmail { get; set; }
         public DateTime OrderDate { get; set; }
-        public string ShipToAddress { get; set; } // Flattened from Address object
+        public string ShipToAddress { get; set; } 
         public string DeliveryMethod { get; set; }
         public decimal ShippingPrice { get; set; }
         public IReadOnlyList<MyStore.Shared.DTO.OrderItemDto> OrderItems { get; set; }

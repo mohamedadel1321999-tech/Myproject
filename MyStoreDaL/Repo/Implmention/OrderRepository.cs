@@ -35,9 +35,9 @@ namespace MyStoreDaL.Repo.Implmention
             if (string.IsNullOrEmpty(paymentIntentId))
                 return null;
 
-            // نفترض إن Order فيه PaymentIntentId كـ property
+            
             return await _context.Orders
-                .Include(o => o.OrderItems) // لو عايز تجيب الItems مع الـ Order
+                .Include(o => o.OrderItems) 
                 .FirstOrDefaultAsync(o => o.PaymentIntentId == paymentIntentId);
         }
 
